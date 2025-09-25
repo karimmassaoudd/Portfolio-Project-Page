@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project — Minimal Showcase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Aldrich&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">← Back to Portfolio</a>
+      <span class="brand">Contact</span>
+    </div>
+  </header>
+
+  <!-- Title -->
+  <section class="hero-top">
+    <div class="container">
+      <div class="kicker">Case Study</div>
+      <h1>Travel Explorer Platform</h1>
+      <div class="hero-meta">
+        <span>Role: UX / UI, Front‑end</span>
+        <span>Timeline: Jan — Mar 2025</span>
+        <span>Tools: Figma, HTML/CSS, JS, GSAP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero image -->
+  <section class="hero-bleed">
+    <div class="wrap"><img src="assets/hero.jpg" alt="Hero"></div>
+  </section>
+
+  <main class="content">
+    <section class="section container reveal" id="overview">
+      <div class="kicker">01 / Overview</div>
+      <h2>Designing a faster, calmer way to plan trips</h2>
+      <p class="lead">We simplified search, reduced visual noise, and used motion to guide attention, so people can compare options without losing context.</p>
+    </section>
+
+    <section class="section container">
+      <div class="media-left reveal">
+        <div>
+          <div class="kicker">02 / Problem</div>
+          <h2>Too many choices, not enough clarity</h2>
+          <ul class="bullets">
+            <li>Dense results created decision fatigue.</li>
+            <li>Filters were hidden on mobile.</li>
+            <li>People lost their place when comparing.</li>
+          </ul>
+        </div>
+        <div class="figure"><img src="assets/journey.jpg" alt="Journey map"><div class="caption">Journey map used to align on pain points.</div></div>
+      </div>
+
+      <div class="media-right reveal">
+        <div class="figure"><img src="assets/screen1.jpg" alt="screen"><div class="caption">Responsive layout with sticky context bar.</div></div>
+        <div>
+          <div class="kicker">03 / Solution</div>
+          <h2>Clear structure, progressive filtering, gentle motion</h2>
+          <p>We brought filters forward, added a comparison mode, and used small transitions to explain state changes. The result is calmer and faster.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="design">
+      <div class="kicker">04 / Key Screens</div>
+      <h2>What the experience looks like</h2>
+      <div class="figure"><img src="assets/screen2.jpg" alt="Screen 2"></div>
+      <div class="figure"><img src="assets/screen3.jpg" alt="Screen 3"></div>
+    </section>
+
+    <section class="section container reveal" id="process">
+      <div class="kicker">05 / Process</div>
+      <h2>Build, test, refine</h2>
+      <ul class="timeline">
+        <li><span class="time">Sprint 1</span> Foundation: information architecture, content model, first pass components.</li>
+        <li><span class="time">Sprint 2</span> Search → results flow, responsive grid, focus states & keyboard nav.</li>
+        <li><span class="time">Sprint 3</span> Usability sessions, performance, copy polish, release.</li>
+      </ul>
+    </section>
+
+    <section class="section container reveal" id="outcomes">
+      <div class="kicker">06 / Outcomes</div>
+      <h2>Measured impact</h2>
+      <div class="kpis">
+        <div class="kpi"><span class="num">-32</span>%<small>time to result</small></div>
+        <div class="kpi"><span class="num">+18</span>%<small>conversion</small></div>
+        <div class="kpi"><span class="num">+22</span>%<small>mobile task success</small></div>
+      </div>
+      <p class="quote">“The redesign finally makes trip planning usable on mobile.” <cite>— Product Lead</cite></p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="rule"></div>
+    <p>© <span id="year"></span> Karim Massaoud — Media & Design</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="project.js"></script>
+</body>
+</html>
